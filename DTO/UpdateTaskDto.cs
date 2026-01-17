@@ -1,10 +1,10 @@
 ﻿using TaskManager.Enums;
 
-namespace TaskManager
+namespace TaskManager.DTO
 {
-    public class UpdateTask
+    public class UpdateTaskDto
     {
-        public string Titulo { get; set; }
+        public string Title { get; set; }
         public string Description { get; set; }
         public Status Status { get; set; }
     }

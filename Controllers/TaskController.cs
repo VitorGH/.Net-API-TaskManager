@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using TaskManager.Data;
+using TaskManager.DTO;
 using TaskManager.Enums;
 
 namespace TaskManager.Controllers
@@ -17,7 +18,7 @@ namespace TaskManager.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> Create(CreateTask task)
+        public async Task<IActionResult> Create(CreateTaskDto task)
         {
             if (string.IsNullOrEmpty(task.Title))
             {
