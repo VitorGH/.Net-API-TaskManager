@@ -1,0 +1,38 @@
+@TaskManager_HostAddress = https://localhost:7291
+
+
+POST {{TaskManager_HostAddress}}/api/task
+Content-Type: application/json
+
+{
+  "title": "Segundo teste",
+  "description": "Arrumar123"
+}
+
+###
+
+@id=1
+GET {{TaskManager_HostAddress}}/api/task/{{id}}
+
+###
+
+GET {{TaskManager_HostAddress}}/api/task
+
+###
+
+@id=1
+PUT {{TaskManager_HostAddress}}/api/task/{{id}}
+Content-Type: application/json
+
+{
+  "Title": "Fazer Café (Atualizado)",
+  "Description": "Usar filtro de papel",
+  "Status": 2
+}
+
+###
+
+@id=1
+DELETE {{TaskManager_HostAddress}}/api/task/{{id}}
+
+###
